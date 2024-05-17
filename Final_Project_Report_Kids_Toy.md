@@ -1,20 +1,29 @@
 # Project Description
 The Traffic Light Controller project aims to develop an embedded system simulating traffic light operations at an intersection. It demonstrates the implementation of defensive programming techniques to ensure reliable and accurate system functionality. This project's versatility extends to various applications, including integration with Lego components to create functional Lego cities.
 
-# Main Objective
+# Main Objective & Features
 The main goal of the Traffic Light Controller project is to develop a robust and dependable traffic light system that accurately simulates the behavior of traffic lights at an intersection, prioritizing safety and efficiency.
-
-# Additional Features
-In addition to the core functionality of controlling traffic lights, the project will implement defensive programming techniques to enhance system reliability.
-- Input validation: Ensuring that input from sensors or buttons is within expected ranges and formats to prevent errors.
-- Error handling: Implementing mechanisms to detect and gracefully recover from errors or unexpected conditions.
-- Redundancy: Incorporating redundant checks or fail-safes to mitigate the impact of failures in critical components.
-- State management: Maintaining consistent and predictable states throughout the system to prevent unexpected behavior.
+- Controllable and customizable LED patterns and LCD messages with buttons
 
 # Development Process
 The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles. The project will begin with an initial prototype focusing on basic functionality, followed by incremental enhancements to incorporate defensive programming techniques. Regular testing and validation will be conducted throughout the development process to ensure the reliability and effectiveness of the system.
 
+## Basic Setup
+The project uses a full-size breadboard, 3 LEDs (red, green, yellow), 3 resistors of 220 ohms, an Arduino Uno 3 microcontroller, and a 16x2 LCD screen.
+[basic scene]()
+
+## LED Setup
+Buttons are used to control the LED patterns. Without any button inputs, the LEDs will switch between each other by itself with a predefined delay. While the green button is pressed, the green LED will light up if it's not already lightened up, the same goes for the red button. Additionally, the yellow LED will be turned on if traffic lights are switched from green to red.
+
+## LCD Setup
+The LCD displays messages according to the LED patterns, which simulates the sidewalk signal: it prints "Cross" when the red traffic light is on, and prints "Do Not Cross" when the green traffic light is on.
+
+## Complete Run
+
+
+
 # Code Breakdown
+NOTE: Only [FINAL_Traffic_Control.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/FINAL_Traffic_Control.ino) is used for the implementation of this project, the other two only act as a placeholder, as documentations on how those files take care of the components. [Sidewalk_LCD.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Sidewalk_LCD.ino) is mainly for controlling the LCD patterns, whereas [Traffic_LED.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Traffic_LED.ino) is in charge of changing the texts on the LCD screen.
 
 ## Traffic_LED.ino
 This code file defines the pin numbers used for the traffic lights and buttons.
