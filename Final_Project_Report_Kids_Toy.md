@@ -21,6 +21,11 @@ The following is the list of the hardware components used for this project and p
 # Development Process
 The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles.
 
+## Testing & Debugging
+- **LED Pattern** wa implemented first, including switching between different LEDs and configuring the delays between each of them.
+- **Press Button** functionality was implemented second, as soon as the LEDs were finely tweaked. 
+- **LCD Display** was implemented last after both the LEDs and press buttons worked harmoniously with each other. 
+
 ## Basic Setup
 The following simulation is done with [Wokwi](https://wokwi.com/), a powerful online simulation tool.<br><br>
 ![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Setup.png)
