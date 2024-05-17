@@ -76,7 +76,7 @@ This code file defines the pin numbers used for the traffic lights and buttons.
 - Resets the system by displaying a waiting message on the LCD and turning off the LEDs after the pedestrian crossing sequence is completed.
 
 # Unique Aspects 
-The uniqueness of this project lies in its emphasis on defensive programming techniques to enhance system robustness and reliability. By prioritizing defensive programming principles, the Traffic Light Controller project aims to deliver a highly dependable embedded system capable of accurately simulating real-world traffic light and sidewalk signal operations.
+The uniqueness of this project lies in its emphasis on defensive programming techniques to enhance system robustness and reliability. By prioritizing defensive programming principles, this embedded design project aims to deliver a highly dependable and customizable system capable of simulating real-world traffic light and sidewalk signal operations.
 
 # Conclusion
 This project represents a significant effort in developing an embedded system that not only achieves its primary goal of simulating such traffic operations but also incorporates defensive programming techniques to ensure system reliability and robustness. Through iterative design, which is implementing functional piece by piece, it aims to deliver a high-quality solution that demonstrates the effectiveness of defensive programming principles in embedded systems development.
