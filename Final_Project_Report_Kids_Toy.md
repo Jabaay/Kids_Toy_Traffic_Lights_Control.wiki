@@ -35,7 +35,13 @@ When the green LED is on, the LCD screen will print "Do Not Cross" as an indicat
 The LED lights will switch between each other automatically if no button input is detected.<br><br>
 [LED-Auto.mp4](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/LED-Auto.mp4)<br>
 
+https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/6f68243f-ced6-4c82-86cb-fa67f26f0cc6
+
 ## Complete Run
+
+https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/3ad5e29b-bf6c-4335-84cf-735860fc43f1
+
+
 
 # Code Breakdown
 NOTE: Only [FINAL_Traffic_Control.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/FINAL_Traffic_Control.ino) is used for the implementation of this project, the other two only act as a placeholder, as documentations on how those files take care of the components. [Sidewalk_LCD.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Sidewalk_LCD.ino) is mainly for controlling the LCD patterns, whereas [Traffic_LED.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Traffic_LED.ino) is in charge of changing the texts on the LCD screen.
