@@ -4,6 +4,9 @@ The Traffic Light Controller project aims to develop an embedded system simulati
 # Main Objective & Features
 The main goal of the Traffic Light Controller project is to develop a robust and dependable traffic light system that simulates the behavior of traffic lights and sidewalk signals at an intersection.
 - Controllable and customizable LED patterns and LCD messages with buttons
+- Switchable LED lights
+- Functional Buttons that can change LED patterns
+- LCD screen that displays message accordingly
 
 # Hardware Components
 The following is the list of the hardware components used for this project and purchase links.
