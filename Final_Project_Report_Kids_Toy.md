@@ -40,13 +40,13 @@ https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/cc14c
 ## Button Setup
 Press buttons are used to control the LED lights, which essentially mimics how crosswalk buttons work.<br>
 
-If the green LED is on, and the red button is pressed.<br>
+If the green LED is on, and the red button is pressed, then it will switch to the red LED.<br>
 
 https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/bf5afbad-5023-4bb3-999f-697388d563a1
 
 
 
-If the red LED is on, and the green button is pressed.<br>
+If the red LED is on, and the green button is pressed, then it will switch to the green LED.<br>
 
 https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/3851f462-30a0-4b34-9607-2210b416a6b2
 
