@@ -2,7 +2,7 @@
 The Traffic Light Controller project aims to develop an embedded system simulating traffic light and sidewalk signal operations at an intersection, which can be versatility extended into various applications, including integration with Lego components to create functional Lego cities for kids.
 
 # Main Objective & Features
-The main goal of the Traffic Light Controller project is to develop a robust and dependable traffic light system that accurately simulates the behavior of traffic lights at an intersection, prioritizing safety and efficiency.
+The main goal of the Traffic Light Controller project is to develop a robust and dependable traffic light system that accurately simulates the behavior of traffic lights and sidewalk signals at an intersection, prioritizing safety and efficiency.
 - Controllable and customizable LED patterns and LCD messages with buttons
 
 # Hardware Components
