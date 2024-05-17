@@ -15,7 +15,6 @@ The following is the list of the hardware components used for this project and p
   - 220 Ω Resistors (x2)
   - 6mm Pushbuttons (x2)
 
-
 # Development Process
 The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles.
 
@@ -34,8 +33,7 @@ When the green LED is on, the LCD screen will print "Do Not Cross" as an indicat
 ![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)<br>
 
 The LED lights will switch between each other automatically if no button input is detected.<br><br>
-[LED-Auto.mp4](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/LED-Auto.mp4)<br>
-
+https://drive.google.com/file/d/1ephOuLiTFdS-ODkNsPC-D25BQdczpXef/view?usp=sharing<br>
 
 ## Complete Run
 
