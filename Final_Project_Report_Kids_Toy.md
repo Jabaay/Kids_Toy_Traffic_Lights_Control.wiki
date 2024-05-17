@@ -13,13 +13,14 @@ The project uses a full-size breadboard, 3 LEDs (red, green, yellow), 3 resistor
 ![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Setup.png)
 
 ## LED Setup
-Buttons are used to control the LED patterns. Without any button inputs, the LEDs will switch between each other by itself with a predefined delay. While the green button is pressed, the green LED will light up if it's not already lightened up, the same goes for the red button. Additionally, the yellow LED will be turned on if traffic lights are switched from green to red.
+Buttons are used to control the LED patterns. Without any button inputs, the LEDs will switch between each other by itself with a predefined delay. While the green button is pressed, the green LED will light up if it's not already lightened up, the same goes for the red button. Additionally, the yellow LED will be turned on if traffic lights are switched from green to red.<br><br>
+![Red-LED-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Red-LED-Cross.png)
+![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)
 
 ## LCD Setup
 The LCD displays messages according to the LED patterns, which simulates the sidewalk signal: it prints "Cross" when the red traffic light is on, and prints "Do Not Cross" when the green traffic light is on.
 
 ## Complete Run
-
 
 # Code Breakdown
 NOTE: Only [FINAL_Traffic_Control.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/FINAL_Traffic_Control.ino) is used for the implementation of this project, the other two only act as a placeholder, as documentations on how those files take care of the components. [Sidewalk_LCD.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Sidewalk_LCD.ino) is mainly for controlling the LCD patterns, whereas [Traffic_LED.ino](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Traffic_LED.ino) is in charge of changing the texts on the LCD screen.
