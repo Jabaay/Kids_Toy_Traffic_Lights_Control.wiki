@@ -9,7 +9,7 @@ The main goal of the Traffic Light Controller project is to develop a robust and
 The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles. The project will begin with an initial prototype focusing on basic functionality, followed by incremental enhancements to incorporate defensive programming techniques. Regular testing and validation will be conducted throughout the development process to ensure the reliability and effectiveness of the system.
 
 ## Basic Setup
-The project uses a full-size breadboard, 3 LEDs (red, green, yellow), 3 resistors of 220 ohms, an Arduino Uno 3 microcontroller, and a 16x2 LCD screen.
+The project uses a full-size breadboard, 3 LEDs (red, green, yellow), 3 resistors of 220 ohms, an Arduino Uno 3 microcontroller, and a 16x2 LCD screen.<br>
 ![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Setup.png)
 
 ## LED Setup
