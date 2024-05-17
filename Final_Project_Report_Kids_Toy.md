@@ -32,15 +32,11 @@ When the red LED is on, the LCD screen will print "Cross" as an indicator for th
 When the green LED is on, the LCD screen will print "Do Not Cross" as an indicator for the pedestrians to not cross the sidewalk.<br><br>
 ![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)<br>
 
-The LED lights will switch between each other automatically if no button input is detected.<br><br>
-[LED-Auto.mp4](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/LED-Auto.mp4)<br>
-
+The LED lights will switch between each other automatically if no button input is detected (each light phase stays for 10 seconds).<br><br>
 https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/6f68243f-ced6-4c82-86cb-fa67f26f0cc6
 
 ## Complete Run
-
-https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/3ad5e29b-bf6c-4335-84cf-735860fc43f1
-
+Shortened the LED delay to 5 seconds for a complete run.
 
 
 # Code Breakdown
