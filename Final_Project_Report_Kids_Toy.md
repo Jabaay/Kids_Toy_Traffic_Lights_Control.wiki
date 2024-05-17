@@ -33,7 +33,10 @@ When the green LED is on, the LCD screen will print "Do Not Cross" as an indicat
 ![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)<br>
 
 The LED lights will switch between each other automatically if no button input is detected (each light phase stays for 10 seconds).<br><br>
-https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/6f68243f-ced6-4c82-86cb-fa67f26f0cc6
+
+https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/3b365506-4dc6-4938-a085-4622f0754628
+
+
 
 ## Complete Run
 Shortened the LED delay to 5 seconds for a complete run.
