@@ -23,7 +23,7 @@ This code file defines the pin numbers used for the traffic lights and buttons.
 - Simulates vehicle traffic once the red button is pressed, or pedestrian crossing if the green button is pressed.
 - Simulates the sequence of traffic lights (green-yellow-red) with delays between each switch.
 
-## Pedestrian_LCD.ino
+## Sidewalk_LCD.ino
 - Initializes an LCD display and defines the pins for the LCD components.
 - Activates the pedestrian crossing sequence by displaying a message on the LCD, turning on the appropriate LEDs, when the pedestrian button is pressed.
 - Resets the system by displaying a waiting message on the LCD and turning off the LEDs after the pedestrian crossing sequence is completed.
