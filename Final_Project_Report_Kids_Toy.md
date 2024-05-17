@@ -19,7 +19,7 @@ The following is the list of the hardware components used for this project and p
 The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles.
 
 ## Basic Setup
-The following simulation is done within Wokwi, a powerful online simulation tool.<br><br>
+The following simulation is done with [Wokwi](https://wokwi.com/), a powerful online simulation tool.<br><br>
 ![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Setup.png)
 
 ## LCD & LCD Setup
