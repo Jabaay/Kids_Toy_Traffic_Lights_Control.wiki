@@ -14,7 +14,11 @@ The project uses a full-size breadboard, 3 LEDs (red, green, yellow), 3 resistor
 
 ## LED Setup
 Buttons are used to control the LED patterns. Without any button inputs, the LEDs will switch between each other by itself with a predefined delay. While the green button is pressed, the green LED will light up if it's not already lightened up, the same goes for the red button. Additionally, the yellow LED will be turned on if traffic lights are switched from green to red.<br><br>
-![Red-LED-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Red-LED-Cross.png)
+
+When the red LED is on, the LCD screen will print "Cross" as an indicator for the pedestrians to start crossing the sidewalk.
+![Red-LED-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Red-LED-Cross.png)<br><br>
+
+When the green LED is on, the LCD screen will print "Do Not Cross" as an indicator for the pedestrians to not crossing the sidewalk.
 ![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)
 
 ## LCD Setup
