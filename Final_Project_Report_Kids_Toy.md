@@ -33,7 +33,7 @@ When the green LED is on, the LCD screen will print "Do Not Cross" as an indicat
 ![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)<br>
 
 The LED lights will switch between each other automatically if no button input is detected.<br><br>
-![LED-Auto.mp4](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/LED-Auto.mp4)<br>
+[LED-Auto.mp4](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/LED-Auto.mp4)<br>
 
 ## Complete Run
 
