@@ -28,17 +28,17 @@ The development process for the Traffic Light Controller project will follow a s
 
 ## Basic Setup
 The following simulation is done with [Wokwi](https://wokwi.com/), a powerful online simulation tool.<br><br>
-![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Setup.png)
+![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Media/Setup.png)
 
 ## LCD & LCD Setup
 Buttons are used to control the LED patterns. Without any button inputs, the LEDs will switch between each other by itself with a predefined delay. While the green button is pressed, the green LED will light up if it's not already lightened up, the same goes for the red button. Additionally, the yellow LED will be turned on if traffic lights are switched from green to red. <br>
 Moreover, the LCD screen is used to display messages according to the LED patterns, which simulates the sidewalk signal: it prints "Cross" when the red traffic light is on, and prints "Do Not Cross" when the green traffic light is on.<br>
 
 When the red LED is on, the LCD screen will print "Cross" as an indicator for the pedestrians to start crossing the sidewalk.<br><br>
-![Red-LED-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Red-LED-Cross.png)<br>
+![Red-LED-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Media/Red-LED-Cross.png)<br>
 
 When the green LED is on, the LCD screen will print "Do Not Cross" as an indicator for the pedestrians to not cross the sidewalk.<br><br>
-![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Green-LED-Dont-Cross.png)<br>
+![Green-LED-Dont-Cross.png](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Media/Green-LED-Dont-Cross.png)<br>
 
 The LED lights will switch between different colors automatically (red-green, green-yellow-red) if no button input is detected (each light has a delay of 10 seconds).<br>
 
