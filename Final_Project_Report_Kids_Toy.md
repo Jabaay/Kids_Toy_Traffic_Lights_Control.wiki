@@ -37,8 +37,13 @@ The LED lights will switch between different colors automatically (red-green, gr
 https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/cc14c8ac-4550-47e9-b0c7-2c8e9c91ad22
 
 
-## Complete Run
-Shortened the LED delay to 5 seconds for a complete run.
+## Button Setup
+Shortened the LED delay to 5 seconds to demonstrate how the buttons work with the LED lights and LCD screen.<br><br>
+
+If the green LED is on, and the red button is pressed.<br>
+
+
+If the red LED is on, and the green button is pressed.<br>
 
 
 # Code Breakdown
