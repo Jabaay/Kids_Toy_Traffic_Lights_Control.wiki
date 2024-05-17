@@ -38,7 +38,7 @@ https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/assets/119708810/cc14c
 
 
 ## Button Setup
-Shortened the LED delay to 5 seconds to demonstrate how the buttons work with the LED lights and LCD screen.<br><br>
+Shortened the LED delay to 5 seconds to demonstrate how the buttons work with the LED lights and LCD screen.<br>
 
 If the green LED is on, and the red button is pressed.<br>
 
