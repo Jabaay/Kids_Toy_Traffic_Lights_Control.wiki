@@ -5,11 +5,22 @@ The Traffic Light Controller project aims to develop an embedded system simulati
 The main goal of the Traffic Light Controller project is to develop a robust and dependable traffic light system that accurately simulates the behavior of traffic lights at an intersection, prioritizing safety and efficiency.
 - Controllable and customizable LED patterns and LCD messages with buttons
 
+# Hardware Components
+The following is the list of the hardware components used for this project and purchase links.
+- [Arduino Uno R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/ref=sr_1_4?dib=eyJ2IjoiMSJ9.l-LnYHdK3nC_IV8JzW5avDFAqLRDaMJSkroaZhdQMdjx6XuRdjtv5wHn7eO4bdBoT86WeWuUXJjDwuXmzHiD0LBTsw0uJpgcAkvekc22LmaPK8ek-1L22Zec8KEwziByKqJ4S__MwLDYYGTuetJYOPcI0pREXdzjwAPszaaFlWFTv_ORxoppYiGIaEGim-9dl1ijbqjQkJKS4deFU9rV66NQOTo4lGjXII813XOOWdM.ImPeAoTI56viAWqpMduCVYQO18i46wdP0qEfAufVkZg&dib_tag=se&keywords=arduino+uno&qid=1715984305&sr=8-4) (x1)
+- [LCD Screen](https://www.amazon.com/GeeekPi-Character-Backlight-Raspberry-Electrical/dp/B07S7PJYM6/ref=sr_1_4?crid=2I6YOLO9GAA9B&dib=eyJ2IjoiMSJ9.QYeVwCp156qlqD4Ok4gFqUssDPUCNd-lC6PcmawMNwqOStpPZfbzZgqSuw7Tbkcozj9qq73MOO4c5vDAZGYyhhGxwbHhJYOsBd33IoQXGt3jXXLgA5EjCxe2MUvSe0juzMTDfDyIzJiOPKtms4Pwe6YtixdvDkTVU6p4JPJhCrLWJKEJrso1hbNfZpd23bRRTahBDMkm53-k3ANLQM3rqf7brKMPHjkM6iP-50nj0fw.6-bfu-29VCBsAs3DWzLkK35HiezmJa2CbJmQ6__u568&dib_tag=se&keywords=lcd+screen&qid=1715984369&sprefix=lcd+screen%2Caps%2C104&sr=8-4) (x1)
+- [Full-size Breadboard](https://www.amazon.com/EL-CP-003-Breadboard-Solderless-Distribution-Connecting/dp/B01EV6LJ7G/ref=sr_1_5?crid=3FW6C3KXNCW93&dib=eyJ2IjoiMSJ9.pZcr8q-UKCNtfsQDJ7PSOsFKAs0dzrQJFwnmHQrTI3PNxbVLLS3gIXZnpyrUuJyJxiyM9zuhR4IxMqIZ958K6eR5fH1-r-5-Q2f62ZiWHZz8mkZT27zlzVrO9uzGhQ1HsNi9sHO-AQOUuTqz55xxVWk4uxPQxFzLKG4yTCVPPfUT5P_8fgjS3DZklDKyze7rmsuggj4EXC2RHsn5Z4tY5BMpADojY0RE3ZAZQgmkuU8.gA3bKIAXywabwrB5BQdbEcGuhcE2BdwFMgdxQ67hp20&dib_tag=se&keywords=breadboard&qid=1715984386&sprefix=breadboard%2Caps%2C119&sr=8-5)
+- [Starter Kit](https://www.amazon.com/Smraza-Breadboard-Resistors-Mega2560-Raspberry/dp/B01HRR7EBG/ref=sr_1_5_pp?crid=1HQPGOCSBQ83X&dib=eyJ2IjoiMSJ9.KEwcBQTALayd_Eq_zNF4ohD0UEnO0x-HD3Y5Sp9o7QvZAAgVoEYgKKIJA_iriW7fBRF_K_06fj7e-Np1lr9OwFwVjU2HpI8Qsp1eymVMYgU17SQ7l3NcRijumuY0xtHwH35low0kkA7uOZfxpFG20qbRaBhKPqZldjvb3CDJ_2GyhR7bWQQyfXxnCSURTmXEmD7FOJ1HITUMTNabyc4-j3UQGTAd7enHfq4ESiYT5oU3KaE_vww911iK-5kEzBJK7r5c_-rJQI4EeJSXX5BReOc5T2niyuFkQdOsl1v6uVY.I_qt2EDyj-eT6yxIebWhWYlgWb1YhGqeVPWSeonQxgU&dib_tag=se&keywords=starter+kit&qid=1715984400&sprefix=starter+kit%2Caps%2C104&sr=8-5) that includes the following:<br>
+  - LED lights (x3)
+  - 220 Ω Resistors (x2)
+  - 6mm Pushbuttons (x2)
+
+
 # Development Process
-The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles. The project will begin with an initial prototype focusing on basic functionality, followed by incremental enhancements to incorporate defensive programming techniques. Regular testing and validation will be conducted throughout the development process to ensure the reliability and effectiveness of the system.
+The development process for the Traffic Light Controller project will follow a structured approach, incorporating iterative design and testing cycles.
 
 ## Basic Setup
-The project uses a full-size breadboard, 3 LEDs (red, green, yellow), 3 resistors of 220 ohms, an Arduino Uno 3 microcontroller, and a 16x2 LCD screen.<br><br>
+The following simulation is done within Wokwi, a powerful online simulation tool.<br><br>
 ![Basic Setup](https://github.com/Jabaay/Kids_Toy_Traffic_Lights_Control/blob/main/Images/Setup.png)
 
 ## LCD & LCD Setup
